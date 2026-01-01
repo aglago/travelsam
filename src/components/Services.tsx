@@ -5,6 +5,7 @@ import CalculatedWeather from "./design/CalculatedWeatherIcon";
 import BestFlightsIcon from "./design/BestFlightsIcon";
 import LocalEventsIcon from "./design/LocalEventsIcon";
 import CustomizationReview from "./design/CustomizationReview";
+import Pluses from "./design/Plues";
 
 const services = [
   {
@@ -42,6 +43,7 @@ export default function Services() {
   });
   return (
     <section className="py-20 relative">
+        <Pluses className="absolute top-20 right-20" />
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div
