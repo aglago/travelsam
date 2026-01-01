@@ -16,7 +16,7 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="w-full bg-white border-b border-gray-100 sticky top-0 z-50 backdrop-blur-sm">
+    <nav className="w-full sticky top-0 z-50 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -33,13 +33,13 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-gray-800 text-base font-normal hover:text-amber-500 transition-colors duration-200 relative group"
+                className="text-gray-800 text-base font-normal hover:text-primary transition-colors duration-200 relative group"
                 style={{
                   animation: `fadeInDown 0.5s ease-out ${index * 0.1}s both`
                 }}
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-amber-500 transition-all duration-300 group-hover:w-full" />
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
               </Link>
             ))}
           </div>
@@ -48,7 +48,7 @@ export default function Navbar() {
           <div className="hidden lg:flex items-center space-x-6">
             <Link
               href="/login"
-              className="text-gray-800 text-base font-medium hover:text-amber-500 transition-colors duration-200"
+              className="text-gray-800 text-base font-medium hover:text-primary transition-colors duration-200"
             >
               Login
             </Link>
@@ -56,12 +56,12 @@ export default function Navbar() {
             <Button
               asChild
               variant="outline"
-              className="rounded-md border-gray-800 text-gray-800 hover:bg-amber-500 hover:text-white hover:border-amber-500 transition-all duration-300"
+              className="rounded-md bg-primary text-white hover:bg-primary/90 hover:text-white transition-all duration-300"
             >
               <Link href="/signup">Sign up</Link>
             </Button>
 
-            <button className="flex items-center space-x-1 text-gray-800 hover:text-amber-500 transition-colors duration-200">
+            <button className="flex items-center space-x-1 text-gray-800 hover:text-primary transition-colors duration-200">
               <span className="text-base font-medium">EN</span>
               <ChevronDown className="w-4 h-4" />
             </button>
@@ -93,7 +93,7 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="block text-gray-800 text-base font-normal hover:text-amber-500 hover:translate-x-2 transition-all duration-200"
+              className="block text-gray-800 text-base font-normal hover:text-primary hover:translate-x-2 transition-all duration-200"
               onClick={() => setIsMenuOpen(false)}
             >
               {link.label}
@@ -103,7 +103,7 @@ export default function Navbar() {
           <div className="pt-4 space-y-3 border-t border-gray-100">
             <Link
               href="/login"
-              className="block text-gray-800 text-base font-medium hover:text-amber-500 transition-colors duration-200"
+              className="block text-gray-800 text-base font-medium hover:text-primary transition-colors duration-200"
               onClick={() => setIsMenuOpen(false)}
             >
               Login
@@ -112,14 +112,14 @@ export default function Navbar() {
             <Button
               asChild
               variant="outline"
-              className="w-full rounded-md border-gray-800 text-gray-800 hover:bg-amber-500 hover:text-white hover:border-amber-500 transition-all duration-300"
+              className="w-full rounded-md border-gray-800 text-gray-800 hover:bg-primary hover:text-white hover:border-primary transition-all duration-300"
             >
               <Link href="/signup" onClick={() => setIsMenuOpen(false)}>
                 Sign up
               </Link>
             </Button>
 
-            <button className="flex items-center space-x-1 text-gray-800 hover:text-amber-500 transition-colors duration-200">
+            <button className="flex items-center space-x-1 text-gray-800 hover:text-primary transition-colors duration-200">
               <span className="text-base font-medium">EN</span>
               <ChevronDown className="w-4 h-4" />
             </button>

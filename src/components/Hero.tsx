@@ -21,7 +21,7 @@ export default function Hero() {
         <HeroRightBlog className="hidden lg:block absolute right-0 top-0 w-full md:w-3/5 lg:w-191.5 h-full bg-linear-to-l from-orange-100 to-transparent animate-blob-delayed" />
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-15 pb-16 md:pt-28 md:pb-24">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 md:pt-28 md:pb-24">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
           <div className="space-y-8 animate-fade-in-up">
@@ -83,7 +83,7 @@ export default function Hero() {
                 src="/images/hero-image.png"
                 alt="Travel destination - beautiful landscape"
                 fill
-                className="object-cover z-20"
+                className="object-contain z-20 lg:scale-125"
                 priority
               />
             </div>
